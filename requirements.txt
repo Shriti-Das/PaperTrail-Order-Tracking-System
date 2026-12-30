@@ -1,0 +1,11 @@
+
+fastapi
+uvicorn[standard]
+sqlalchemy
+streamlit
+pytest
+httpx
+pydantic
+python-multipart
+email-validator
+requests
